@@ -1,0 +1,29 @@
+{
+  "propertyHero": "lodge.jpg",
+  "roomGalleries": {
+    "Workshop Suite": [
+      "workshop-suite.jpg",
+      "workshop-suite-lounge.jpg",
+      "workshop-suite-reverse.jpg",
+      "workshop-suite-bathroom.jpg"
+    ],
+    "Aurora Observatory": [
+      "aurora-observatory.jpg",
+      "aurora-observatory-lounge.jpg",
+      "aurora-observatory-reverse.jpg",
+      "aurora-observatory-bathroom.jpg"
+    ],
+    "Reindeer Stables": [
+      "reindeer-stables.jpg",
+      "reindeer-stables-lounge.jpg",
+      "reindeer-stables-reverse.jpg",
+      "reindeer-stables-bathroom.jpg"
+    ],
+    "Candy Cane Village": [
+      "candy-cane-village.jpg",
+      "candy-cane-village-lounge.jpg",
+      "candy-cane-village-reverse.jpg",
+      "candy-cane-village-bathroom.jpg"
+    ]
+  }
+}

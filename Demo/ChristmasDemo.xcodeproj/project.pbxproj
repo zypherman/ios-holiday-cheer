@@ -1,0 +1,416 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1E0AB3F09B2ECC59C01C53AC /* reindeer-stables.jpg in Resources */ = {isa = PBXBuildFile; fileRef = E61395990C01C27DE091DA92 /* reindeer-stables.jpg */; };
+		29479817CD4271CDCC220CCA /* workshop-suite.jpg in Resources */ = {isa = PBXBuildFile; fileRef = EE05AE9DDB0A28ECF2A7EA2E /* workshop-suite.jpg */; };
+		472B2587685C90AED5DF356A /* ChristmasDemoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AA542D2EA74966D1D22355D /* ChristmasDemoApp.swift */; };
+		7358075E4B8AA7FACC53BA04 /* candy-cane-village.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 5B984E525734ECB3ED209CEC /* candy-cane-village.jpg */; };
+		A41D2D922CE6D624F908664A /* ChristmasTheme in Frameworks */ = {isa = PBXBuildFile; productRef = 377103215653A457D31E3377 /* ChristmasTheme */; };
+		B33840E330411F83DCF2BA4C /* lodge.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 402B164C074BFFB25D52922B /* lodge.jpg */; };
+		C77D758229F6529AA82640DE /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 99153496DF86C5D9AC36AF30 /* Foundation.framework */; };
+		E628F9BF2F3A706BFFDA1044 /* aurora-observatory.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 5611F6D31B1A36B9A21D05BA /* aurora-observatory.jpg */; };
+		2B407272A6CC40C5B6EC0242 /* aurora-observatory-bathroom.jpg in Resources */ = {isa = PBXBuildFile; fileRef = A320EEE012844DC7AA2239C6 /* aurora-observatory-bathroom.jpg */; };
+		4709885427AD4B9BB77D6969 /* aurora-observatory-lounge.jpg in Resources */ = {isa = PBXBuildFile; fileRef = A22848D2739248B597E8422B /* aurora-observatory-lounge.jpg */; };
+		24454985EE38496C8E697671 /* aurora-observatory-reverse.jpg in Resources */ = {isa = PBXBuildFile; fileRef = CEC0893C4AA1496287E4710C /* aurora-observatory-reverse.jpg */; };
+		EAEC17C1335C4425BDA1FFAC /* candy-cane-village-bathroom.jpg in Resources */ = {isa = PBXBuildFile; fileRef = D5005389BE694FF996BB7802 /* candy-cane-village-bathroom.jpg */; };
+		3E62EA2EE113465C87054CEF /* candy-cane-village-lounge.jpg in Resources */ = {isa = PBXBuildFile; fileRef = EC55D81ECEB549C5AD7BC17C /* candy-cane-village-lounge.jpg */; };
+		F810E6FF058B4340AAA7B141 /* candy-cane-village-reverse.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 3E58C5687D9142078B974C5C /* candy-cane-village-reverse.jpg */; };
+		BF6845EFD5004DC588E60607 /* reindeer-stables-bathroom.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 4C89444E023E49E5BB432578 /* reindeer-stables-bathroom.jpg */; };
+		0E1CD6DA778B41CA8AD7ECD4 /* reindeer-stables-lounge.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 646B1FCB96DD435EAC7AD487 /* reindeer-stables-lounge.jpg */; };
+		BB36C72EEC0948118CE672E0 /* reindeer-stables-reverse.jpg in Resources */ = {isa = PBXBuildFile; fileRef = E692E1B76C0045ECA41162C2 /* reindeer-stables-reverse.jpg */; };
+		7F8633460FB34D57A8BCBCBF /* workshop-suite-bathroom.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 7C951D2543354494955997ED /* workshop-suite-bathroom.jpg */; };
+		C5B24F3BBC9C40578C80EB65 /* workshop-suite-lounge.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 46577EB82A4947C3A1C4672E /* workshop-suite-lounge.jpg */; };
+		8D751837D5584233842A4378 /* workshop-suite-reverse.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 676079E020174343A0A0903E /* workshop-suite-reverse.jpg */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		09AA81F53DC3BC909225D863 /* ChristmasDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ChristmasDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		402B164C074BFFB25D52922B /* lodge.jpg */ = {isa = PBXFileReference; includeInIndex = 1; path = lodge.jpg; sourceTree = "<group>"; };
+		4AA542D2EA74966D1D22355D /* ChristmasDemoApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ChristmasDemoApp.swift; sourceTree = "<group>"; };
+		5611F6D31B1A36B9A21D05BA /* aurora-observatory.jpg */ = {isa = PBXFileReference; includeInIndex = 1; path = "aurora-observatory.jpg"; sourceTree = "<group>"; };
+		5B984E525734ECB3ED209CEC /* candy-cane-village.jpg */ = {isa = PBXFileReference; includeInIndex = 1; path = "candy-cane-village.jpg"; sourceTree = "<group>"; };
+		99153496DF86C5D9AC36AF30 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
+		E61395990C01C27DE091DA92 /* reindeer-stables.jpg */ = {isa = PBXFileReference; includeInIndex = 1; path = "reindeer-stables.jpg"; sourceTree = "<group>"; };
+		EE05AE9DDB0A28ECF2A7EA2E /* workshop-suite.jpg */ = {isa = PBXFileReference; includeInIndex = 1; path = "workshop-suite.jpg"; sourceTree = "<group>"; };
+		A320EEE012844DC7AA2239C6 /* aurora-observatory-bathroom.jpg */ = {isa = PBXFileReference; includeInIndex = 1; path = "aurora-observatory-bathroom.jpg"; sourceTree = "<group>"; };
+		A22848D2739248B597E8422B /* aurora-observatory-lounge.jpg */ = {isa = PBXFileReference; includeInIndex = 1; path = "aurora-observatory-lounge.jpg"; sourceTree = "<group>"; };
+		CEC0893C4AA1496287E4710C /* aurora-observatory-reverse.jpg */ = {isa = PBXFileReference; includeInIndex = 1; path = "aurora-observatory-reverse.jpg"; sourceTree = "<group>"; };
+		D5005389BE694FF996BB7802 /* candy-cane-village-bathroom.jpg */ = {isa = PBXFileReference; includeInIndex = 1; path = "candy-cane-village-bathroom.jpg"; sourceTree = "<group>"; };
+		EC55D81ECEB549C5AD7BC17C /* candy-cane-village-lounge.jpg */ = {isa = PBXFileReference; includeInIndex = 1; path = "candy-cane-village-lounge.jpg"; sourceTree = "<group>"; };
+		3E58C5687D9142078B974C5C /* candy-cane-village-reverse.jpg */ = {isa = PBXFileReference; includeInIndex = 1; path = "candy-cane-village-reverse.jpg"; sourceTree = "<group>"; };
+		4C89444E023E49E5BB432578 /* reindeer-stables-bathroom.jpg */ = {isa = PBXFileReference; includeInIndex = 1; path = "reindeer-stables-bathroom.jpg"; sourceTree = "<group>"; };
+		646B1FCB96DD435EAC7AD487 /* reindeer-stables-lounge.jpg */ = {isa = PBXFileReference; includeInIndex = 1; path = "reindeer-stables-lounge.jpg"; sourceTree = "<group>"; };
+		E692E1B76C0045ECA41162C2 /* reindeer-stables-reverse.jpg */ = {isa = PBXFileReference; includeInIndex = 1; path = "reindeer-stables-reverse.jpg"; sourceTree = "<group>"; };
+		7C951D2543354494955997ED /* workshop-suite-bathroom.jpg */ = {isa = PBXFileReference; includeInIndex = 1; path = "workshop-suite-bathroom.jpg"; sourceTree = "<group>"; };
+		46577EB82A4947C3A1C4672E /* workshop-suite-lounge.jpg */ = {isa = PBXFileReference; includeInIndex = 1; path = "workshop-suite-lounge.jpg"; sourceTree = "<group>"; };
+		676079E020174343A0A0903E /* workshop-suite-reverse.jpg */ = {isa = PBXFileReference; includeInIndex = 1; path = "workshop-suite-reverse.jpg"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B30BDA484FDD8D33B5DC2ADB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C77D758229F6529AA82640DE /* Foundation.framework in Frameworks */,
+				A41D2D922CE6D624F908664A /* ChristmasTheme in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0C2D3346C3F077AE365D79F2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				09AA81F53DC3BC909225D863 /* ChristmasDemo.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1A1407D510F2EDF9533995C5 = {
+			isa = PBXGroup;
+			children = (
+				0C2D3346C3F077AE365D79F2 /* Products */,
+				504A39081F23CDF8E13B17DF /* Frameworks */,
+				4AA542D2EA74966D1D22355D /* ChristmasDemoApp.swift */,
+				E5B54FAD10803834E11566CB /* Photos */,
+			);
+			sourceTree = "<group>";
+		};
+		504A39081F23CDF8E13B17DF /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				DE89D4573FD4EA828A20ACB1 /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		DE89D4573FD4EA828A20ACB1 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				99153496DF86C5D9AC36AF30 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		E5B54FAD10803834E11566CB /* Photos */ = {
+			isa = PBXGroup;
+			children = (
+				5611F6D31B1A36B9A21D05BA /* aurora-observatory.jpg */,
+				5B984E525734ECB3ED209CEC /* candy-cane-village.jpg */,
+				402B164C074BFFB25D52922B /* lodge.jpg */,
+				E61395990C01C27DE091DA92 /* reindeer-stables.jpg */,
+				A320EEE012844DC7AA2239C6 /* aurora-observatory-bathroom.jpg */,
+				A22848D2739248B597E8422B /* aurora-observatory-lounge.jpg */,
+				CEC0893C4AA1496287E4710C /* aurora-observatory-reverse.jpg */,
+				D5005389BE694FF996BB7802 /* candy-cane-village-bathroom.jpg */,
+				EC55D81ECEB549C5AD7BC17C /* candy-cane-village-lounge.jpg */,
+				3E58C5687D9142078B974C5C /* candy-cane-village-reverse.jpg */,
+				4C89444E023E49E5BB432578 /* reindeer-stables-bathroom.jpg */,
+				646B1FCB96DD435EAC7AD487 /* reindeer-stables-lounge.jpg */,
+				E692E1B76C0045ECA41162C2 /* reindeer-stables-reverse.jpg */,
+				7C951D2543354494955997ED /* workshop-suite-bathroom.jpg */,
+				46577EB82A4947C3A1C4672E /* workshop-suite-lounge.jpg */,
+				676079E020174343A0A0903E /* workshop-suite-reverse.jpg */,
+				EE05AE9DDB0A28ECF2A7EA2E /* workshop-suite.jpg */,
+			);
+			name = Photos;
+			path = ..;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		66BA704A5A75A3BF0D13408F /* ChristmasDemo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8555EF4BE27EF48AD64A878F /* Build configuration list for PBXNativeTarget "ChristmasDemo" */;
+			buildPhases = (
+				E179BE060AC90F50D0CB17D6 /* Sources */,
+				B30BDA484FDD8D33B5DC2ADB /* Frameworks */,
+				414966D101436CFBBA1FD7C9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ChristmasDemo;
+			packageProductDependencies = (
+				377103215653A457D31E3377 /* ChristmasTheme */,
+			);
+			productName = ChristmasDemo;
+			productReference = 09AA81F53DC3BC909225D863 /* ChristmasDemo.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DFB6A0D56C343E5A47521914 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = C26AD55596B31FDBEC3B13C9 /* Build configuration list for PBXProject "ChristmasDemo" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 1A1407D510F2EDF9533995C5;
+			minimizedProjectReferenceProxies = 0;
+			packageReferences = (
+				F879BD12536A1E84016A8D8C /* XCLocalSwiftPackageReference ".." */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 0C2D3346C3F077AE365D79F2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				66BA704A5A75A3BF0D13408F /* ChristmasDemo */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		414966D101436CFBBA1FD7C9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E628F9BF2F3A706BFFDA1044 /* aurora-observatory.jpg in Resources */,
+				7358075E4B8AA7FACC53BA04 /* candy-cane-village.jpg in Resources */,
+				B33840E330411F83DCF2BA4C /* lodge.jpg in Resources */,
+				1E0AB3F09B2ECC59C01C53AC /* reindeer-stables.jpg in Resources */,
+				2B407272A6CC40C5B6EC0242 /* aurora-observatory-bathroom.jpg in Resources */,
+				4709885427AD4B9BB77D6969 /* aurora-observatory-lounge.jpg in Resources */,
+				24454985EE38496C8E697671 /* aurora-observatory-reverse.jpg in Resources */,
+				EAEC17C1335C4425BDA1FFAC /* candy-cane-village-bathroom.jpg in Resources */,
+				3E62EA2EE113465C87054CEF /* candy-cane-village-lounge.jpg in Resources */,
+				F810E6FF058B4340AAA7B141 /* candy-cane-village-reverse.jpg in Resources */,
+				BF6845EFD5004DC588E60607 /* reindeer-stables-bathroom.jpg in Resources */,
+				0E1CD6DA778B41CA8AD7ECD4 /* reindeer-stables-lounge.jpg in Resources */,
+				BB36C72EEC0948118CE672E0 /* reindeer-stables-reverse.jpg in Resources */,
+				7F8633460FB34D57A8BCBCBF /* workshop-suite-bathroom.jpg in Resources */,
+				C5B24F3BBC9C40578C80EB65 /* workshop-suite-lounge.jpg in Resources */,
+				8D751837D5584233842A4378 /* workshop-suite-reverse.jpg in Resources */,
+				29479817CD4271CDCC220CCA /* workshop-suite.jpg in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E179BE060AC90F50D0CB17D6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				472B2587685C90AED5DF356A /* ChristmasDemoApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		3090AC979D9C0D60958CFEEA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		6CD9EFD1E69DD38504E293A4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		D9FB5E182CC93363103CD978 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = local.ChristmasTheme.Demo;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		FF09FC92CDE7E3F37657FA3A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = local.ChristmasTheme.Demo;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8555EF4BE27EF48AD64A878F /* Build configuration list for PBXNativeTarget "ChristmasDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FF09FC92CDE7E3F37657FA3A /* Release */,
+				D9FB5E182CC93363103CD978 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C26AD55596B31FDBEC3B13C9 /* Build configuration list for PBXProject "ChristmasDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3090AC979D9C0D60958CFEEA /* Debug */,
+				6CD9EFD1E69DD38504E293A4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		F879BD12536A1E84016A8D8C /* XCLocalSwiftPackageReference ".." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ..;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		377103215653A457D31E3377 /* ChristmasTheme */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F879BD12536A1E84016A8D8C /* XCLocalSwiftPackageReference ".." */;
+			productName = ChristmasTheme;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = DFB6A0D56C343E5A47521914 /* Project object */;
+}
