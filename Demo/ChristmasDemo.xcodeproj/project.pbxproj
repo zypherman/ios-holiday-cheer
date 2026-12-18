@@ -3,53 +3,53 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 46;
+	objectVersion = 60;
 	objects = {
 
 /* Begin PBXBuildFile section */
+		0E1CD6DA778B41CA8AD7ECD4 /* reindeer-stables-lounge.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 646B1FCB96DD435EAC7AD487 /* reindeer-stables-lounge.jpg */; };
 		1E0AB3F09B2ECC59C01C53AC /* reindeer-stables.jpg in Resources */ = {isa = PBXBuildFile; fileRef = E61395990C01C27DE091DA92 /* reindeer-stables.jpg */; };
+		24454985EE38496C8E697671 /* aurora-observatory-reverse.jpg in Resources */ = {isa = PBXBuildFile; fileRef = CEC0893C4AA1496287E4710C /* aurora-observatory-reverse.jpg */; };
 		29479817CD4271CDCC220CCA /* workshop-suite.jpg in Resources */ = {isa = PBXBuildFile; fileRef = EE05AE9DDB0A28ECF2A7EA2E /* workshop-suite.jpg */; };
+		2B407272A6CC40C5B6EC0242 /* aurora-observatory-bathroom.jpg in Resources */ = {isa = PBXBuildFile; fileRef = A320EEE012844DC7AA2239C6 /* aurora-observatory-bathroom.jpg */; };
+		3E62EA2EE113465C87054CEF /* candy-cane-village-lounge.jpg in Resources */ = {isa = PBXBuildFile; fileRef = EC55D81ECEB549C5AD7BC17C /* candy-cane-village-lounge.jpg */; };
+		4709885427AD4B9BB77D6969 /* aurora-observatory-lounge.jpg in Resources */ = {isa = PBXBuildFile; fileRef = A22848D2739248B597E8422B /* aurora-observatory-lounge.jpg */; };
 		472B2587685C90AED5DF356A /* ChristmasDemoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AA542D2EA74966D1D22355D /* ChristmasDemoApp.swift */; };
 		7358075E4B8AA7FACC53BA04 /* candy-cane-village.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 5B984E525734ECB3ED209CEC /* candy-cane-village.jpg */; };
+		7F8633460FB34D57A8BCBCBF /* workshop-suite-bathroom.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 7C951D2543354494955997ED /* workshop-suite-bathroom.jpg */; };
+		8D751837D5584233842A4378 /* workshop-suite-reverse.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 676079E020174343A0A0903E /* workshop-suite-reverse.jpg */; };
 		A41D2D922CE6D624F908664A /* ChristmasTheme in Frameworks */ = {isa = PBXBuildFile; productRef = 377103215653A457D31E3377 /* ChristmasTheme */; };
 		B33840E330411F83DCF2BA4C /* lodge.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 402B164C074BFFB25D52922B /* lodge.jpg */; };
+		BB36C72EEC0948118CE672E0 /* reindeer-stables-reverse.jpg in Resources */ = {isa = PBXBuildFile; fileRef = E692E1B76C0045ECA41162C2 /* reindeer-stables-reverse.jpg */; };
+		BF6845EFD5004DC588E60607 /* reindeer-stables-bathroom.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 4C89444E023E49E5BB432578 /* reindeer-stables-bathroom.jpg */; };
+		C5B24F3BBC9C40578C80EB65 /* workshop-suite-lounge.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 46577EB82A4947C3A1C4672E /* workshop-suite-lounge.jpg */; };
 		C77D758229F6529AA82640DE /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 99153496DF86C5D9AC36AF30 /* Foundation.framework */; };
 		E628F9BF2F3A706BFFDA1044 /* aurora-observatory.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 5611F6D31B1A36B9A21D05BA /* aurora-observatory.jpg */; };
-		2B407272A6CC40C5B6EC0242 /* aurora-observatory-bathroom.jpg in Resources */ = {isa = PBXBuildFile; fileRef = A320EEE012844DC7AA2239C6 /* aurora-observatory-bathroom.jpg */; };
-		4709885427AD4B9BB77D6969 /* aurora-observatory-lounge.jpg in Resources */ = {isa = PBXBuildFile; fileRef = A22848D2739248B597E8422B /* aurora-observatory-lounge.jpg */; };
-		24454985EE38496C8E697671 /* aurora-observatory-reverse.jpg in Resources */ = {isa = PBXBuildFile; fileRef = CEC0893C4AA1496287E4710C /* aurora-observatory-reverse.jpg */; };
 		EAEC17C1335C4425BDA1FFAC /* candy-cane-village-bathroom.jpg in Resources */ = {isa = PBXBuildFile; fileRef = D5005389BE694FF996BB7802 /* candy-cane-village-bathroom.jpg */; };
-		3E62EA2EE113465C87054CEF /* candy-cane-village-lounge.jpg in Resources */ = {isa = PBXBuildFile; fileRef = EC55D81ECEB549C5AD7BC17C /* candy-cane-village-lounge.jpg */; };
 		F810E6FF058B4340AAA7B141 /* candy-cane-village-reverse.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 3E58C5687D9142078B974C5C /* candy-cane-village-reverse.jpg */; };
-		BF6845EFD5004DC588E60607 /* reindeer-stables-bathroom.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 4C89444E023E49E5BB432578 /* reindeer-stables-bathroom.jpg */; };
-		0E1CD6DA778B41CA8AD7ECD4 /* reindeer-stables-lounge.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 646B1FCB96DD435EAC7AD487 /* reindeer-stables-lounge.jpg */; };
-		BB36C72EEC0948118CE672E0 /* reindeer-stables-reverse.jpg in Resources */ = {isa = PBXBuildFile; fileRef = E692E1B76C0045ECA41162C2 /* reindeer-stables-reverse.jpg */; };
-		7F8633460FB34D57A8BCBCBF /* workshop-suite-bathroom.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 7C951D2543354494955997ED /* workshop-suite-bathroom.jpg */; };
-		C5B24F3BBC9C40578C80EB65 /* workshop-suite-lounge.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 46577EB82A4947C3A1C4672E /* workshop-suite-lounge.jpg */; };
-		8D751837D5584233842A4378 /* workshop-suite-reverse.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 676079E020174343A0A0903E /* workshop-suite-reverse.jpg */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		09AA81F53DC3BC909225D863 /* ChristmasDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ChristmasDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		402B164C074BFFB25D52922B /* lodge.jpg */ = {isa = PBXFileReference; includeInIndex = 1; path = lodge.jpg; sourceTree = "<group>"; };
+		3E58C5687D9142078B974C5C /* candy-cane-village-reverse.jpg */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.jpeg; path = "candy-cane-village-reverse.jpg"; sourceTree = "<group>"; };
+		402B164C074BFFB25D52922B /* lodge.jpg */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.jpeg; path = lodge.jpg; sourceTree = "<group>"; };
+		46577EB82A4947C3A1C4672E /* workshop-suite-lounge.jpg */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.jpeg; path = "workshop-suite-lounge.jpg"; sourceTree = "<group>"; };
 		4AA542D2EA74966D1D22355D /* ChristmasDemoApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ChristmasDemoApp.swift; sourceTree = "<group>"; };
-		5611F6D31B1A36B9A21D05BA /* aurora-observatory.jpg */ = {isa = PBXFileReference; includeInIndex = 1; path = "aurora-observatory.jpg"; sourceTree = "<group>"; };
-		5B984E525734ECB3ED209CEC /* candy-cane-village.jpg */ = {isa = PBXFileReference; includeInIndex = 1; path = "candy-cane-village.jpg"; sourceTree = "<group>"; };
+		4C89444E023E49E5BB432578 /* reindeer-stables-bathroom.jpg */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.jpeg; path = "reindeer-stables-bathroom.jpg"; sourceTree = "<group>"; };
+		5611F6D31B1A36B9A21D05BA /* aurora-observatory.jpg */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.jpeg; path = "aurora-observatory.jpg"; sourceTree = "<group>"; };
+		5B984E525734ECB3ED209CEC /* candy-cane-village.jpg */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.jpeg; path = "candy-cane-village.jpg"; sourceTree = "<group>"; };
+		646B1FCB96DD435EAC7AD487 /* reindeer-stables-lounge.jpg */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.jpeg; path = "reindeer-stables-lounge.jpg"; sourceTree = "<group>"; };
+		676079E020174343A0A0903E /* workshop-suite-reverse.jpg */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.jpeg; path = "workshop-suite-reverse.jpg"; sourceTree = "<group>"; };
+		7C951D2543354494955997ED /* workshop-suite-bathroom.jpg */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.jpeg; path = "workshop-suite-bathroom.jpg"; sourceTree = "<group>"; };
 		99153496DF86C5D9AC36AF30 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
-		E61395990C01C27DE091DA92 /* reindeer-stables.jpg */ = {isa = PBXFileReference; includeInIndex = 1; path = "reindeer-stables.jpg"; sourceTree = "<group>"; };
-		EE05AE9DDB0A28ECF2A7EA2E /* workshop-suite.jpg */ = {isa = PBXFileReference; includeInIndex = 1; path = "workshop-suite.jpg"; sourceTree = "<group>"; };
-		A320EEE012844DC7AA2239C6 /* aurora-observatory-bathroom.jpg */ = {isa = PBXFileReference; includeInIndex = 1; path = "aurora-observatory-bathroom.jpg"; sourceTree = "<group>"; };
-		A22848D2739248B597E8422B /* aurora-observatory-lounge.jpg */ = {isa = PBXFileReference; includeInIndex = 1; path = "aurora-observatory-lounge.jpg"; sourceTree = "<group>"; };
-		CEC0893C4AA1496287E4710C /* aurora-observatory-reverse.jpg */ = {isa = PBXFileReference; includeInIndex = 1; path = "aurora-observatory-reverse.jpg"; sourceTree = "<group>"; };
-		D5005389BE694FF996BB7802 /* candy-cane-village-bathroom.jpg */ = {isa = PBXFileReference; includeInIndex = 1; path = "candy-cane-village-bathroom.jpg"; sourceTree = "<group>"; };
-		EC55D81ECEB549C5AD7BC17C /* candy-cane-village-lounge.jpg */ = {isa = PBXFileReference; includeInIndex = 1; path = "candy-cane-village-lounge.jpg"; sourceTree = "<group>"; };
-		3E58C5687D9142078B974C5C /* candy-cane-village-reverse.jpg */ = {isa = PBXFileReference; includeInIndex = 1; path = "candy-cane-village-reverse.jpg"; sourceTree = "<group>"; };
-		4C89444E023E49E5BB432578 /* reindeer-stables-bathroom.jpg */ = {isa = PBXFileReference; includeInIndex = 1; path = "reindeer-stables-bathroom.jpg"; sourceTree = "<group>"; };
-		646B1FCB96DD435EAC7AD487 /* reindeer-stables-lounge.jpg */ = {isa = PBXFileReference; includeInIndex = 1; path = "reindeer-stables-lounge.jpg"; sourceTree = "<group>"; };
-		E692E1B76C0045ECA41162C2 /* reindeer-stables-reverse.jpg */ = {isa = PBXFileReference; includeInIndex = 1; path = "reindeer-stables-reverse.jpg"; sourceTree = "<group>"; };
-		7C951D2543354494955997ED /* workshop-suite-bathroom.jpg */ = {isa = PBXFileReference; includeInIndex = 1; path = "workshop-suite-bathroom.jpg"; sourceTree = "<group>"; };
-		46577EB82A4947C3A1C4672E /* workshop-suite-lounge.jpg */ = {isa = PBXFileReference; includeInIndex = 1; path = "workshop-suite-lounge.jpg"; sourceTree = "<group>"; };
-		676079E020174343A0A0903E /* workshop-suite-reverse.jpg */ = {isa = PBXFileReference; includeInIndex = 1; path = "workshop-suite-reverse.jpg"; sourceTree = "<group>"; };
+		A22848D2739248B597E8422B /* aurora-observatory-lounge.jpg */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.jpeg; path = "aurora-observatory-lounge.jpg"; sourceTree = "<group>"; };
+		A320EEE012844DC7AA2239C6 /* aurora-observatory-bathroom.jpg */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.jpeg; path = "aurora-observatory-bathroom.jpg"; sourceTree = "<group>"; };
+		CEC0893C4AA1496287E4710C /* aurora-observatory-reverse.jpg */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.jpeg; path = "aurora-observatory-reverse.jpg"; sourceTree = "<group>"; };
+		D5005389BE694FF996BB7802 /* candy-cane-village-bathroom.jpg */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.jpeg; path = "candy-cane-village-bathroom.jpg"; sourceTree = "<group>"; };
+		E61395990C01C27DE091DA92 /* reindeer-stables.jpg */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.jpeg; path = "reindeer-stables.jpg"; sourceTree = "<group>"; };
+		E692E1B76C0045ECA41162C2 /* reindeer-stables-reverse.jpg */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.jpeg; path = "reindeer-stables-reverse.jpg"; sourceTree = "<group>"; };
+		EC55D81ECEB549C5AD7BC17C /* candy-cane-village-lounge.jpg */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.jpeg; path = "candy-cane-village-lounge.jpg"; sourceTree = "<group>"; };
+		EE05AE9DDB0A28ECF2A7EA2E /* workshop-suite.jpg */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.jpeg; path = "workshop-suite.jpg"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -165,11 +165,9 @@
 				Base,
 			);
 			mainGroup = 1A1407D510F2EDF9533995C5;
-			minimizedProjectReferenceProxies = 0;
 			packageReferences = (
 				F879BD12536A1E84016A8D8C /* XCLocalSwiftPackageReference ".." */,
 			);
-			preferredProjectObjectVersion = 77;
 			productRefGroup = 0C2D3346C3F077AE365D79F2 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -340,14 +338,22 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8GMAV4KGYR;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = local.ChristmasTheme.Demo;
 				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
@@ -360,14 +366,22 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8GMAV4KGYR;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = local.ChristmasTheme.Demo;
 				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				VALIDATE_PRODUCT = YES;
@@ -407,7 +421,6 @@
 /* Begin XCSwiftPackageProductDependency section */
 		377103215653A457D31E3377 /* ChristmasTheme */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = F879BD12536A1E84016A8D8C /* XCLocalSwiftPackageReference ".." */;
 			productName = ChristmasTheme;
 		};
 /* End XCSwiftPackageProductDependency section */

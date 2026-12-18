@@ -59,7 +59,7 @@ struct HolidayGarlandSlot: View {
 
 Use `HolidayRatesContainer(isReady: availabilityLoaded) { ExistingRatesContent() }` with the app’s actual names. Pass readiness when the initial results are on screen. Handle loading, empty and error states with the existing app UI. Keep the wrapper mounted across ordinary refreshes. Put `HolidayGarlandSlot()` below the hero inside the content. Read `@Environment(\.showsChristmasTheme) private var festive` **inside** the content for text, actions, snow, lights and ornaments. Avoid a second timer or an identity reset on replay.
 
-The package bundles Santa. If available, expose the app’s approved template-compatible `hyattLogo` in the main bundle for the sleigh. An absent logo is fine. The flight resets when the screen disappears. Replay appears at bottom trailing after a completed burst while ready. Keep it clear of sticky controls. Reduce Motion skips the flight, reveals the theme and keeps snow and lights still.
+The package bundles Santa and the full-color World of Hyatt sleigh badge. No host logo asset is required. The flight resets when the screen disappears. Replay appears at bottom trailing after a completed burst while ready. Keep it clear of sticky controls. Reduce Motion skips the flight, reveals the theme and keeps snow and lights still.
 
 ## Layer the outdoor image
 

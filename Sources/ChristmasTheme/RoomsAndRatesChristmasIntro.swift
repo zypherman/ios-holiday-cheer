@@ -195,7 +195,6 @@ private struct RoomsAndRatesChristmasFlyover: View {
     let startedAt: Date
     let sleighImage: UIImage
 
-    private let logo = UIImage(named: "hyattLogo", in: .main, compatibleWith: nil)
     private let sackBaseOffset: CGFloat = 19
     private let gold = ChristmasTheme.champagne
     private let wrappingColors = [
@@ -276,20 +275,23 @@ private struct RoomsAndRatesChristmasFlyover: View {
     }
 
     private func sleighSprite(width: CGFloat, height: CGFloat) -> some View {
-        let wordmarkWidth = width * 0.095
+        // Anchor the enamel badge to the side panel of the 1320 × 440 sleigh artwork.
+        let unit = width / 1320
         return Image(uiImage: sleighImage)
             .resizable()
             .frame(width: width, height: height)
             .overlay(alignment: .topLeading) {
-                if let logo {
-                    Image(uiImage: logo)
-                        .renderingMode(.template)
-                        .resizable()
-                        .scaledToFit()
-                        .foregroundStyle(.white)
-                        .frame(width: wordmarkWidth, height: wordmarkWidth / 4)
-                        .offset(x: width * 0.175, y: height * 0.735)
-                }
+                let badge = RoundedRectangle(cornerRadius: 14 * unit, style: .continuous)
+                Image("sleighHyatt", bundle: .module)
+                    .renderingMode(.original)
+                    .resizable()
+                    .scaledToFit()
+                    .frame(width: 99 * unit, height: 99 * unit)
+                    .clipShape(badge)
+                    .overlay { badge.strokeBorder(gold.gradient, lineWidth: 4 * unit) }
+                    .shadow(color: .black.opacity(0.5), radius: 3 * unit, y: 3 * unit)
+                    .rotationEffect(.degrees(4))
+                    .position(x: 164 * unit, y: 298 * unit)
             }
     }
 

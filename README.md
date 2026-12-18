@@ -14,7 +14,7 @@ Give the app-side Codex instance [INTEGRATION.md](INTEGRATION.md). It covers the
 2. Choose the **ChristmasDemo** scheme and an iOS 26 or later simulator.
 3. Press **⌘R**. The flight plays automatically unless Reduce Motion is enabled.
 
-Tap the circular arrow to start over, use the moon or sun to switch appearance, and tap **View rates** for sample two-night totals. The demo runs offline with the local package and one lodge photo and four swipeable photos per room from the repository root. The hotel and rates are fictional. The demo has no Hyatt logo asset.
+Tap the circular arrow to start over, use the moon or sun to switch appearance, and tap **View rates** for sample two-night totals. The demo runs offline with the local package and one lodge photo and four swipeable photos per room from the repository root. The hotel and rates are fictional. The sleigh displays the full-color World of Hyatt logo bundled with the package.
 
 ## Development
 
@@ -31,7 +31,7 @@ RoomsAndRatesContent()
     .modifier(RoomsAndRatesChristmasIntro(isReady: availabilityLoaded))
 ```
 
-Inside the content, read `@Environment(\.showsChristmasTheme)` to style the screen. Reserve `ChristmasGarland.height` when `reservesRoomsAndRatesChristmasGarland` is true so the reveal does not move the rates. If the app supplies a template-compatible image named `hyattLogo`, the sleigh displays it.
+Inside the content, read `@Environment(\.showsChristmasTheme)` to style the screen. Reserve `ChristmasGarland.height` when `reservesRoomsAndRatesChristmasGarland` is true so the reveal does not move the rates.
 
 The modifier adds a circular Liquid Glass replay icon in the bottom trailing corner after the burst finishes. It hides during playback and while `isReady` is false. Replaying restarts the theme transition without rebuilding the screen or resetting its scroll position. Skipped flights do not enable replay.
 
